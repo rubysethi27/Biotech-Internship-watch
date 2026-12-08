@@ -1,6 +1,58 @@
 {
-  "generated_at": "2026-12-04T08:15:39.667702+00:00",
+  "generated_at": "2026-12-08T02:52:48.673495+00:00",
   "jobs": [
+    {
+      "company": "Vertex Pharmaceuticals",
+      "title": "Summer 2027 Intern, Clinical Monitoring",
+      "location": "Boston, MA",
+      "url": "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Summer-2027-Intern--Clinical-Monitoring_REQ-31414-1",
+      "category": "pharma_biotech",
+      "track": "general",
+      "matched_keywords": "",
+      "source": "workday",
+      "first_seen_date": "2026-12-08",
+      "last_seen_date": "2026-12-08",
+      "status": "open"
+    },
+    {
+      "company": "Vertex Pharmaceuticals",
+      "title": "Summer 2027 Intern, Statistical Programming",
+      "location": "Boston, MA",
+      "url": "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Summer-2027-Intern--Statistical-Programming_REQ-31411-1",
+      "category": "pharma_biotech",
+      "track": "general",
+      "matched_keywords": "",
+      "source": "workday",
+      "first_seen_date": "2026-12-08",
+      "last_seen_date": "2026-12-08",
+      "status": "open"
+    },
+    {
+      "company": "Vertex Pharmaceuticals",
+      "title": "Summer 2027 Intern, Biometrics & Real World Evidence",
+      "location": "Boston, MA",
+      "url": "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Summer-2027-Intern--Biometrics---Real-World-Evidence_REQ-31412",
+      "category": "pharma_biotech",
+      "track": "general",
+      "matched_keywords": "",
+      "source": "workday",
+      "first_seen_date": "2026-12-08",
+      "last_seen_date": "2026-12-08",
+      "status": "open"
+    },
+    {
+      "company": "Trinity Life Sciences",
+      "title": "Consultant, Competitive Intelligence",
+      "location": "India - Gurgaon",
+      "url": "https://trinitylifesciences.wd108.myworkdayjobs.com/Trinity/job/India---Gurgaon/Consultant_JR100862",
+      "category": "consulting",
+      "track": "business",
+      "matched_keywords": "competitive intelligence",
+      "source": "workday",
+      "first_seen_date": "2026-12-08",
+      "last_seen_date": "2026-12-08",
+      "status": "open"
+    },
     {
       "company": "Vertex Pharmaceuticals",
       "title": "Summer Intern 2027, Pathobiology, Preclinical Safety Assessment",
@@ -1467,7 +1519,7 @@
       "matched_keywords": "market research",
       "source": "greenhouse",
       "first_seen_date": "2026-10-12",
-      "last_seen_date": "2026-12-04",
+      "last_seen_date": "2026-12-08",
       "status": "open"
     },
     {
@@ -3612,7 +3664,7 @@
       "matched_keywords": "market access",
       "source": "greenhouse",
       "first_seen_date": "2026-08-23",
-      "last_seen_date": "2026-12-04",
+      "last_seen_date": "2026-12-08",
       "status": "open"
     },
     {
@@ -3635,98 +3687,98 @@
       "ats": "workday",
       "status": "error",
       "error": "HTTP 429 on wd1 -- response: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 100%;             font-family: 'Roboto', sans-serif;             color: #333333;         }          .graphicsContainer {             backgroun",
-      "last_checked": "2026-12-04T08:15:39.667702+00:00"
+      "last_checked": "2026-12-08T02:52:48.673495+00:00"
     },
     {
       "company": "Merck",
       "ats": "workday",
       "status": "error",
       "error": "HTTP 429 on wd5 -- response: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 100%;             font-family: 'Roboto', sans-serif;             color: #333333;         }          .graphicsContainer {             backgroun",
-      "last_checked": "2026-12-04T08:15:39.667702+00:00"
+      "last_checked": "2026-12-08T02:52:48.673495+00:00"
     },
     {
       "company": "Pfizer",
       "ats": "workday",
       "status": "error",
       "error": "HTTP 429 on wd1 -- response: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 100%;             font-family: 'Roboto', sans-serif;             color: #333333;         }          .graphicsContainer {             backgroun",
-      "last_checked": "2026-12-04T08:15:39.667702+00:00"
+      "last_checked": "2026-12-08T02:52:48.673495+00:00"
     },
     {
       "company": "Regeneron",
       "ats": "workday",
       "status": "error",
       "error": "HTTP 429 on wd1 -- response: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 100%;             font-family: 'Roboto', sans-serif;             color: #333333;         }          .graphicsContainer {             backgroun",
-      "last_checked": "2026-12-04T08:15:39.667702+00:00"
+      "last_checked": "2026-12-08T02:52:48.673495+00:00"
     },
     {
       "company": "Vertex Pharmaceuticals",
       "ats": "workday",
-      "status": "error",
-      "error": "HTTP 429 on wd501 -- response: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 100%;             font-family: 'Roboto', sans-serif;             color: #333333;         }          .graphicsContainer {             backgroun",
-      "last_checked": "2026-12-04T08:15:39.667702+00:00"
+      "status": "ok",
+      "error": null,
+      "last_checked": "2026-12-08T02:52:48.673495+00:00"
     },
     {
       "company": "Novartis",
       "ats": "workday",
       "status": "error",
       "error": "HTTP 429 on wd3 -- response: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 100%;             font-family: 'Roboto', sans-serif;             color: #333333;         }          .graphicsContainer {             backgroun",
-      "last_checked": "2026-12-04T08:15:39.667702+00:00"
+      "last_checked": "2026-12-08T02:52:48.673495+00:00"
     },
     {
       "company": "Bristol Myers Squibb",
       "ats": "workday",
       "status": "error",
       "error": "HTTP 429 on wd5 -- response: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 100%;             font-family: 'Roboto', sans-serif;             color: #333333;         }          .graphicsContainer {             backgroun",
-      "last_checked": "2026-12-04T08:15:39.667702+00:00"
+      "last_checked": "2026-12-08T02:52:48.673495+00:00"
     },
     {
       "company": "Genentech",
       "ats": "workday",
       "status": "error",
       "error": "HTTP 429 on wd3 -- response: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 100%;             font-family: 'Roboto', sans-serif;             color: #333333;         }          .graphicsContainer {             backgroun",
-      "last_checked": "2026-12-04T08:15:39.667702+00:00"
+      "last_checked": "2026-12-08T02:52:48.673495+00:00"
     },
     {
       "company": "Amgen",
       "ats": "workday",
       "status": "error",
       "error": "HTTP 429 on wd1 -- response: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 100%;             font-family: 'Roboto', sans-serif;             color: #333333;         }          .graphicsContainer {             backgroun",
-      "last_checked": "2026-12-04T08:15:39.667702+00:00"
+      "last_checked": "2026-12-08T02:52:48.673495+00:00"
     },
     {
       "company": "Gilead Sciences",
       "ats": "workday",
       "status": "error",
       "error": "HTTP 429 on wd1 -- response: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 100%;             font-family: 'Roboto', sans-serif;             color: #333333;         }          .graphicsContainer {             backgroun",
-      "last_checked": "2026-12-04T08:15:39.667702+00:00"
+      "last_checked": "2026-12-08T02:52:48.673495+00:00"
     },
     {
       "company": "Johnson & Johnson",
       "ats": "workday",
-      "status": "ok",
-      "error": null,
-      "last_checked": "2026-12-04T08:15:39.667702+00:00"
+      "status": "error",
+      "error": "HTTP 429 on wd5 -- response: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 100%;             font-family: 'Roboto', sans-serif;             color: #333333;         }          .graphicsContainer {             backgroun",
+      "last_checked": "2026-12-08T02:52:48.673495+00:00"
     },
     {
       "company": "Kiniksa Pharmaceuticals",
       "ats": "greenhouse",
       "status": "ok",
       "error": null,
-      "last_checked": "2026-12-04T08:15:39.667702+00:00"
+      "last_checked": "2026-12-08T02:52:48.673495+00:00"
     },
     {
       "company": "Trinity Life Sciences",
       "ats": "workday",
-      "status": "error",
-      "error": "HTTP 429 on wd108 -- response: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 100%;             font-family: 'Roboto', sans-serif;             color: #333333;         }          .graphicsContainer {             backgroun",
-      "last_checked": "2026-12-04T08:15:39.667702+00:00"
+      "status": "ok",
+      "error": null,
+      "last_checked": "2026-12-08T02:52:48.673495+00:00"
     },
     {
       "company": "Putnam Associates",
       "ats": "greenhouse",
       "status": "ok",
       "error": null,
-      "last_checked": "2026-12-04T08:15:39.667702+00:00"
+      "last_checked": "2026-12-08T02:52:48.673495+00:00"
     }
   ],
   "watchlist": [
