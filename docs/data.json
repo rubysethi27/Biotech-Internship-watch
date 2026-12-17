@@ -1,6 +1,58 @@
 {
-  "generated_at": "2026-12-15T10:42:03.008883+00:00",
+  "generated_at": "2026-12-17T18:16:56.129716+00:00",
   "jobs": [
+    {
+      "company": "Merck",
+      "title": "2027 Future Talent Program - 3DT Materials & Process Co-op",
+      "location": "USA - Pennsylvania - West Point",
+      "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---Pennsylvania---West-Point/XMLNAME-2027-Future-Talent-Program---3DT-Materials---Process-Co-op_R416102",
+      "category": "pharma_biotech",
+      "track": "general",
+      "matched_keywords": "",
+      "source": "workday",
+      "first_seen_date": "2026-12-17",
+      "last_seen_date": "2026-12-17",
+      "status": "open"
+    },
+    {
+      "company": "Merck",
+      "title": "2027 Future Talent Program - 3DT Operations - Co-op",
+      "location": "USA - Pennsylvania - West Point",
+      "url": "https://msd.wd5.myworkdayjobs.com/SearchJobs/job/USA---Pennsylvania---West-Point/XMLNAME-2027-Future-Talent-Program---3DT-Operations---Co-op_R416101",
+      "category": "pharma_biotech",
+      "track": "general",
+      "matched_keywords": "",
+      "source": "workday",
+      "first_seen_date": "2026-12-17",
+      "last_seen_date": "2026-12-17",
+      "status": "open"
+    },
+    {
+      "company": "Amgen",
+      "title": "Grad Intern - Evidence Implementation (Summer 2027)",
+      "location": "United States - Remote",
+      "url": "https://amgen.wd1.myworkdayjobs.com/Careers/job/United-States---Remote/Grad-Intern---Evidence-Implementation--Summer-2027-_R-264952",
+      "category": "pharma_biotech",
+      "track": "general",
+      "matched_keywords": "",
+      "source": "workday",
+      "first_seen_date": "2026-12-17",
+      "last_seen_date": "2026-12-17",
+      "status": "open"
+    },
+    {
+      "company": "Amgen",
+      "title": "Grad Intern \u2013 Global Regulatory Policy (Summer 2027)",
+      "location": "United States - Remote",
+      "url": "https://amgen.wd1.myworkdayjobs.com/Careers/job/United-States---Remote/Grad-Intern---Global-Regulatory-Policy--Summer-2027-_R-263543",
+      "category": "pharma_biotech",
+      "track": "general",
+      "matched_keywords": "",
+      "source": "workday",
+      "first_seen_date": "2026-12-17",
+      "last_seen_date": "2026-12-17",
+      "status": "open"
+    },
     {
       "company": "Vertex Pharmaceuticals",
       "title": "Legal Intern",
@@ -12,7 +64,7 @@
       "source": "workday",
       "first_seen_date": "2026-12-11",
       "last_seen_date": "2026-12-15",
-      "status": "open"
+      "status": "closed"
     },
     {
       "company": "Vertex Pharmaceuticals",
@@ -25,7 +77,7 @@
       "source": "workday",
       "first_seen_date": "2026-12-11",
       "last_seen_date": "2026-12-15",
-      "status": "open"
+      "status": "closed"
     },
     {
       "company": "Vertex Pharmaceuticals",
@@ -1571,7 +1623,7 @@
       "matched_keywords": "market research",
       "source": "greenhouse",
       "first_seen_date": "2026-10-12",
-      "last_seen_date": "2026-12-15",
+      "last_seen_date": "2026-12-17",
       "status": "open"
     },
     {
@@ -3716,7 +3768,7 @@
       "matched_keywords": "market access",
       "source": "greenhouse",
       "first_seen_date": "2026-08-23",
-      "last_seen_date": "2026-12-15",
+      "last_seen_date": "2026-12-17",
       "status": "open"
     },
     {
@@ -3739,98 +3791,98 @@
       "ats": "workday",
       "status": "error",
       "error": "HTTP 429 on wd1 -- response: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 100%;             font-family: 'Roboto', sans-serif;             color: #333333;         }          .graphicsContainer {             backgroun",
-      "last_checked": "2026-12-15T10:42:03.008883+00:00"
+      "last_checked": "2026-12-17T18:16:56.129716+00:00"
     },
     {
       "company": "Merck",
       "ats": "workday",
-      "status": "error",
-      "error": "HTTP 429 on wd5 -- response: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 100%;             font-family: 'Roboto', sans-serif;             color: #333333;         }          .graphicsContainer {             backgroun",
-      "last_checked": "2026-12-15T10:42:03.008883+00:00"
+      "status": "ok",
+      "error": null,
+      "last_checked": "2026-12-17T18:16:56.129716+00:00"
     },
     {
       "company": "Pfizer",
       "ats": "workday",
-      "status": "error",
-      "error": "HTTP 429 on wd1 -- response: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 100%;             font-family: 'Roboto', sans-serif;             color: #333333;         }          .graphicsContainer {             backgroun",
-      "last_checked": "2026-12-15T10:42:03.008883+00:00"
+      "status": "ok",
+      "error": null,
+      "last_checked": "2026-12-17T18:16:56.129716+00:00"
     },
     {
       "company": "Regeneron",
       "ats": "workday",
-      "status": "error",
-      "error": "HTTP 429 on wd1 -- response: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 100%;             font-family: 'Roboto', sans-serif;             color: #333333;         }          .graphicsContainer {             backgroun",
-      "last_checked": "2026-12-15T10:42:03.008883+00:00"
+      "status": "ok",
+      "error": null,
+      "last_checked": "2026-12-17T18:16:56.129716+00:00"
     },
     {
       "company": "Vertex Pharmaceuticals",
       "ats": "workday",
-      "status": "ok",
-      "error": null,
-      "last_checked": "2026-12-15T10:42:03.008883+00:00"
+      "status": "error",
+      "error": "HTTP 429 on wd501 -- response: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 100%;             font-family: 'Roboto', sans-serif;             color: #333333;         }          .graphicsContainer {             backgroun",
+      "last_checked": "2026-12-17T18:16:56.129716+00:00"
     },
     {
       "company": "Novartis",
       "ats": "workday",
       "status": "error",
       "error": "HTTP 429 on wd3 -- response: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 100%;             font-family: 'Roboto', sans-serif;             color: #333333;         }          .graphicsContainer {             backgroun",
-      "last_checked": "2026-12-15T10:42:03.008883+00:00"
+      "last_checked": "2026-12-17T18:16:56.129716+00:00"
     },
     {
       "company": "Bristol Myers Squibb",
       "ats": "workday",
-      "status": "error",
-      "error": "HTTP 429 on wd5 -- response: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 100%;             font-family: 'Roboto', sans-serif;             color: #333333;         }          .graphicsContainer {             backgroun",
-      "last_checked": "2026-12-15T10:42:03.008883+00:00"
+      "status": "ok",
+      "error": null,
+      "last_checked": "2026-12-17T18:16:56.129716+00:00"
     },
     {
       "company": "Genentech",
       "ats": "workday",
       "status": "error",
       "error": "HTTP 429 on wd3 -- response: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 100%;             font-family: 'Roboto', sans-serif;             color: #333333;         }          .graphicsContainer {             backgroun",
-      "last_checked": "2026-12-15T10:42:03.008883+00:00"
+      "last_checked": "2026-12-17T18:16:56.129716+00:00"
     },
     {
       "company": "Amgen",
       "ats": "workday",
-      "status": "error",
-      "error": "HTTP 429 on wd1 -- response: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 100%;             font-family: 'Roboto', sans-serif;             color: #333333;         }          .graphicsContainer {             backgroun",
-      "last_checked": "2026-12-15T10:42:03.008883+00:00"
+      "status": "ok",
+      "error": null,
+      "last_checked": "2026-12-17T18:16:56.129716+00:00"
     },
     {
       "company": "Gilead Sciences",
       "ats": "workday",
       "status": "error",
       "error": "HTTP 429 on wd1 -- response: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 100%;             font-family: 'Roboto', sans-serif;             color: #333333;         }          .graphicsContainer {             backgroun",
-      "last_checked": "2026-12-15T10:42:03.008883+00:00"
+      "last_checked": "2026-12-17T18:16:56.129716+00:00"
     },
     {
       "company": "Johnson & Johnson",
       "ats": "workday",
-      "status": "error",
-      "error": "HTTP 429 on wd5 -- response: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 100%;             font-family: 'Roboto', sans-serif;             color: #333333;         }          .graphicsContainer {             backgroun",
-      "last_checked": "2026-12-15T10:42:03.008883+00:00"
+      "status": "ok",
+      "error": null,
+      "last_checked": "2026-12-17T18:16:56.129716+00:00"
     },
     {
       "company": "Kiniksa Pharmaceuticals",
       "ats": "greenhouse",
       "status": "ok",
       "error": null,
-      "last_checked": "2026-12-15T10:42:03.008883+00:00"
+      "last_checked": "2026-12-17T18:16:56.129716+00:00"
     },
     {
       "company": "Trinity Life Sciences",
       "ats": "workday",
       "status": "ok",
       "error": null,
-      "last_checked": "2026-12-15T10:42:03.008883+00:00"
+      "last_checked": "2026-12-17T18:16:56.129716+00:00"
     },
     {
       "company": "Putnam Associates",
       "ats": "greenhouse",
       "status": "ok",
       "error": null,
-      "last_checked": "2026-12-15T10:42:03.008883+00:00"
+      "last_checked": "2026-12-17T18:16:56.129716+00:00"
     }
   ],
   "watchlist": [
