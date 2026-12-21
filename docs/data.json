@@ -1,6 +1,136 @@
 {
-  "generated_at": "2026-12-17T18:16:56.129716+00:00",
+  "generated_at": "2026-12-21T21:36:07.806876+00:00",
   "jobs": [
+    {
+      "company": "Pfizer",
+      "title": "Manager Business Analyst",
+      "location": "Costa Rica - Escazu",
+      "url": "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/Costa-Rica---Escazu/Manager-Business-Analyst_4969813",
+      "category": "pharma_biotech",
+      "track": "business",
+      "matched_keywords": "business analyst",
+      "source": "workday",
+      "first_seen_date": "2026-12-21",
+      "last_seen_date": "2026-12-21",
+      "status": "open"
+    },
+    {
+      "company": "Pfizer",
+      "title": "Health Representative Internal Medicine",
+      "location": "Argentina - Buenos Aires",
+      "url": "https://pfizer.wd1.myworkdayjobs.com/PfizerCareers/job/Argentina---Buenos-Aires/Health-Representative-Internal-Medicine_4969787",
+      "category": "pharma_biotech",
+      "track": "general",
+      "matched_keywords": "",
+      "source": "workday",
+      "first_seen_date": "2026-12-21",
+      "last_seen_date": "2026-12-21",
+      "status": "open"
+    },
+    {
+      "company": "Vertex Pharmaceuticals",
+      "title": "Summer 2027 Intern, Clinical Data Management",
+      "location": "Boston, MA",
+      "url": "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Summer-2027-Intern--Clinical-Data-Management_REQ-31417-1",
+      "category": "pharma_biotech",
+      "track": "general",
+      "matched_keywords": "",
+      "source": "workday",
+      "first_seen_date": "2026-12-21",
+      "last_seen_date": "2026-12-21",
+      "status": "open"
+    },
+    {
+      "company": "Vertex Pharmaceuticals",
+      "title": "Summer Intern 2027, Drug Metabolism & Pharmacokinetics",
+      "location": "San Diego, CA",
+      "url": "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/San-Diego-CA/Summer-Intern-2027--Drug-Metabolism---Pharmacokinetics_REQ-31305-1",
+      "category": "pharma_biotech",
+      "track": "general",
+      "matched_keywords": "",
+      "source": "workday",
+      "first_seen_date": "2026-12-21",
+      "last_seen_date": "2026-12-21",
+      "status": "open"
+    },
+    {
+      "company": "Vertex Pharmaceuticals",
+      "title": "Summer 2027 Intern, Analytical Development Drug Substance Control Strategy",
+      "location": "Boston, MA",
+      "url": "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Summer-2027-Intern--Analytical-Development-Drug-Substance-Control-Strategy_REQ-32003-1",
+      "category": "pharma_biotech",
+      "track": "general",
+      "matched_keywords": "",
+      "source": "workday",
+      "first_seen_date": "2026-12-21",
+      "last_seen_date": "2026-12-21",
+      "status": "open"
+    },
+    {
+      "company": "Vertex Pharmaceuticals",
+      "title": "Summer 2027 Intern, Clinical Trial Strategy & Delivery (Remote)",
+      "location": "Boston, MA",
+      "url": "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Summer-2027-Intern--Clinical-Trial-Strategy---Delivery--Remote-_REQ-31430-1",
+      "category": "pharma_biotech",
+      "track": "general",
+      "matched_keywords": "",
+      "source": "workday",
+      "first_seen_date": "2026-12-21",
+      "last_seen_date": "2026-12-21",
+      "status": "open"
+    },
+    {
+      "company": "Vertex Pharmaceuticals",
+      "title": "Summer 2027 Intern, Statistical Programming (Remote)",
+      "location": "Boston, MA",
+      "url": "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Summer-2027-Intern--Statistical-Programming--Remote-_REQ-31410-1",
+      "category": "pharma_biotech",
+      "track": "general",
+      "matched_keywords": "",
+      "source": "workday",
+      "first_seen_date": "2026-12-21",
+      "last_seen_date": "2026-12-21",
+      "status": "open"
+    },
+    {
+      "company": "Amgen",
+      "title": "Undergrad Intern - Manufacturing and Clinical Supply - Process Development (Summer 2027)",
+      "location": "US - California - Thousand Oaks",
+      "url": "https://amgen.wd1.myworkdayjobs.com/Careers/job/US---California---Thousand-Oaks/Undergrad-Intern---Manufacturing-and-Clinical-Supply---Process-Development--Summer-2027-_R-259434",
+      "category": "pharma_biotech",
+      "track": "general",
+      "matched_keywords": "",
+      "source": "workday",
+      "first_seen_date": "2026-12-21",
+      "last_seen_date": "2026-12-21",
+      "status": "open"
+    },
+    {
+      "company": "Amgen",
+      "title": "Grad Co-op \u2013 Oncology Patient Navigation & Case Management Strategy",
+      "location": "United States - Remote",
+      "url": "https://amgen.wd1.myworkdayjobs.com/Careers/job/United-States---Remote/Grad-Co-op---Oncology-Patient-Navigation---Case-Management-Strategy_R-265224",
+      "category": "pharma_biotech",
+      "track": "general",
+      "matched_keywords": "",
+      "source": "workday",
+      "first_seen_date": "2026-12-21",
+      "last_seen_date": "2026-12-21",
+      "status": "open"
+    },
+    {
+      "company": "Amgen",
+      "title": "Grad Co-op \u2013 Operations OGP MIT-LGO",
+      "location": "4 Locations",
+      "url": "https://amgen.wd1.myworkdayjobs.com/Careers/job/US---Rhode-Island---West-Greenwich/Grad-Co-op---Operations-OGP-MIT-LGO_R-265101",
+      "category": "pharma_biotech",
+      "track": "general",
+      "matched_keywords": "",
+      "source": "workday",
+      "first_seen_date": "2026-12-21",
+      "last_seen_date": "2026-12-21",
+      "status": "open"
+    },
     {
       "company": "Merck",
       "title": "2027 Future Talent Program - 3DT Materials & Process Co-op",
@@ -12,7 +142,7 @@
       "source": "workday",
       "first_seen_date": "2026-12-17",
       "last_seen_date": "2026-12-17",
-      "status": "open"
+      "status": "closed"
     },
     {
       "company": "Merck",
@@ -25,7 +155,7 @@
       "source": "workday",
       "first_seen_date": "2026-12-17",
       "last_seen_date": "2026-12-17",
-      "status": "open"
+      "status": "closed"
     },
     {
       "company": "Amgen",
@@ -38,7 +168,7 @@
       "source": "workday",
       "first_seen_date": "2026-12-17",
       "last_seen_date": "2026-12-17",
-      "status": "open"
+      "status": "closed"
     },
     {
       "company": "Amgen",
@@ -51,7 +181,7 @@
       "source": "workday",
       "first_seen_date": "2026-12-17",
       "last_seen_date": "2026-12-17",
-      "status": "open"
+      "status": "closed"
     },
     {
       "company": "Vertex Pharmaceuticals",
@@ -1623,7 +1753,7 @@
       "matched_keywords": "market research",
       "source": "greenhouse",
       "first_seen_date": "2026-10-12",
-      "last_seen_date": "2026-12-17",
+      "last_seen_date": "2026-12-21",
       "status": "open"
     },
     {
@@ -1797,7 +1927,7 @@
     },
     {
       "company": "Vertex Pharmaceuticals",
-      "title": "Spring 2027 Co-op, Business Process Excellence, HR Transformation",
+      "title": "Spring 2027 Co-op, Project Management, Business Process Excellence - HR Transformation",
       "location": "Boston, MA",
       "url": "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/Spring-2027-Co-op-Business-Process-Excellence--HR-Transformation_REQ-31104-1",
       "category": "pharma_biotech",
@@ -1805,8 +1935,8 @@
       "matched_keywords": "",
       "source": "workday",
       "first_seen_date": "2026-10-08",
-      "last_seen_date": "2026-12-01",
-      "status": "closed"
+      "last_seen_date": "2026-12-21",
+      "status": "open"
     },
     {
       "company": "Vertex Pharmaceuticals",
@@ -3768,7 +3898,7 @@
       "matched_keywords": "market access",
       "source": "greenhouse",
       "first_seen_date": "2026-08-23",
-      "last_seen_date": "2026-12-17",
+      "last_seen_date": "2026-12-21",
       "status": "open"
     },
     {
@@ -3789,100 +3919,100 @@
     {
       "company": "Moderna",
       "ats": "workday",
-      "status": "error",
-      "error": "HTTP 429 on wd1 -- response: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 100%;             font-family: 'Roboto', sans-serif;             color: #333333;         }          .graphicsContainer {             backgroun",
-      "last_checked": "2026-12-17T18:16:56.129716+00:00"
+      "status": "ok",
+      "error": null,
+      "last_checked": "2026-12-21T21:36:07.806876+00:00"
     },
     {
       "company": "Merck",
       "ats": "workday",
-      "status": "ok",
-      "error": null,
-      "last_checked": "2026-12-17T18:16:56.129716+00:00"
+      "status": "error",
+      "error": "HTTP 429 on wd5 -- response: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 100%;             font-family: 'Roboto', sans-serif;             color: #333333;         }          .graphicsContainer {             backgroun",
+      "last_checked": "2026-12-21T21:36:07.806876+00:00"
     },
     {
       "company": "Pfizer",
       "ats": "workday",
       "status": "ok",
       "error": null,
-      "last_checked": "2026-12-17T18:16:56.129716+00:00"
+      "last_checked": "2026-12-21T21:36:07.806876+00:00"
     },
     {
       "company": "Regeneron",
       "ats": "workday",
       "status": "ok",
       "error": null,
-      "last_checked": "2026-12-17T18:16:56.129716+00:00"
+      "last_checked": "2026-12-21T21:36:07.806876+00:00"
     },
     {
       "company": "Vertex Pharmaceuticals",
       "ats": "workday",
-      "status": "error",
-      "error": "HTTP 429 on wd501 -- response: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 100%;             font-family: 'Roboto', sans-serif;             color: #333333;         }          .graphicsContainer {             backgroun",
-      "last_checked": "2026-12-17T18:16:56.129716+00:00"
+      "status": "ok",
+      "error": null,
+      "last_checked": "2026-12-21T21:36:07.806876+00:00"
     },
     {
       "company": "Novartis",
       "ats": "workday",
       "status": "error",
       "error": "HTTP 429 on wd3 -- response: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 100%;             font-family: 'Roboto', sans-serif;             color: #333333;         }          .graphicsContainer {             backgroun",
-      "last_checked": "2026-12-17T18:16:56.129716+00:00"
+      "last_checked": "2026-12-21T21:36:07.806876+00:00"
     },
     {
       "company": "Bristol Myers Squibb",
       "ats": "workday",
-      "status": "ok",
-      "error": null,
-      "last_checked": "2026-12-17T18:16:56.129716+00:00"
+      "status": "error",
+      "error": "HTTP 429 on wd5 -- response: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 100%;             font-family: 'Roboto', sans-serif;             color: #333333;         }          .graphicsContainer {             backgroun",
+      "last_checked": "2026-12-21T21:36:07.806876+00:00"
     },
     {
       "company": "Genentech",
       "ats": "workday",
       "status": "error",
       "error": "HTTP 429 on wd3 -- response: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 100%;             font-family: 'Roboto', sans-serif;             color: #333333;         }          .graphicsContainer {             backgroun",
-      "last_checked": "2026-12-17T18:16:56.129716+00:00"
+      "last_checked": "2026-12-21T21:36:07.806876+00:00"
     },
     {
       "company": "Amgen",
       "ats": "workday",
       "status": "ok",
       "error": null,
-      "last_checked": "2026-12-17T18:16:56.129716+00:00"
+      "last_checked": "2026-12-21T21:36:07.806876+00:00"
     },
     {
       "company": "Gilead Sciences",
       "ats": "workday",
-      "status": "error",
-      "error": "HTTP 429 on wd1 -- response: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 100%;             font-family: 'Roboto', sans-serif;             color: #333333;         }          .graphicsContainer {             backgroun",
-      "last_checked": "2026-12-17T18:16:56.129716+00:00"
+      "status": "ok",
+      "error": null,
+      "last_checked": "2026-12-21T21:36:07.806876+00:00"
     },
     {
       "company": "Johnson & Johnson",
       "ats": "workday",
-      "status": "ok",
-      "error": null,
-      "last_checked": "2026-12-17T18:16:56.129716+00:00"
+      "status": "error",
+      "error": "HTTP 429 on wd5 -- response: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 100%;             font-family: 'Roboto', sans-serif;             color: #333333;         }          .graphicsContainer {             backgroun",
+      "last_checked": "2026-12-21T21:36:07.806876+00:00"
     },
     {
       "company": "Kiniksa Pharmaceuticals",
       "ats": "greenhouse",
       "status": "ok",
       "error": null,
-      "last_checked": "2026-12-17T18:16:56.129716+00:00"
+      "last_checked": "2026-12-21T21:36:07.806876+00:00"
     },
     {
       "company": "Trinity Life Sciences",
       "ats": "workday",
       "status": "ok",
       "error": null,
-      "last_checked": "2026-12-17T18:16:56.129716+00:00"
+      "last_checked": "2026-12-21T21:36:07.806876+00:00"
     },
     {
       "company": "Putnam Associates",
       "ats": "greenhouse",
       "status": "ok",
       "error": null,
-      "last_checked": "2026-12-17T18:16:56.129716+00:00"
+      "last_checked": "2026-12-21T21:36:07.806876+00:00"
     }
   ],
   "watchlist": [
