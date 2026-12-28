@@ -1,6 +1,84 @@
 {
-  "generated_at": "2026-12-24T19:27:55.686713+00:00",
+  "generated_at": "2026-12-28T23:16:29.751631+00:00",
   "jobs": [
+    {
+      "company": "Moderna",
+      "title": "Intern, Infectious Disease Epidemiology",
+      "location": "Unknown",
+      "url": "https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Cambridge-Massachusetts/Intern--Infectious-Disease-Epidemiology_R19878",
+      "category": "pharma_biotech",
+      "track": "general",
+      "matched_keywords": "",
+      "source": "workday",
+      "first_seen_date": "2026-12-28",
+      "last_seen_date": "2026-12-28",
+      "status": "open"
+    },
+    {
+      "company": "Moderna",
+      "title": "Intern, Biometrics",
+      "location": "Unknown",
+      "url": "https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Cambridge-Massachusetts/Intern--Biometrics_R19865",
+      "category": "pharma_biotech",
+      "track": "general",
+      "matched_keywords": "",
+      "source": "workday",
+      "first_seen_date": "2026-12-28",
+      "last_seen_date": "2026-12-28",
+      "status": "open"
+    },
+    {
+      "company": "Moderna",
+      "title": "Intern, Regulatory Affairs",
+      "location": "Unknown",
+      "url": "https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Toronto---Canada/Intern--Regulatory-Affairs_R19946",
+      "category": "pharma_biotech",
+      "track": "general",
+      "matched_keywords": "",
+      "source": "workday",
+      "first_seen_date": "2026-12-28",
+      "last_seen_date": "2026-12-28",
+      "status": "open"
+    },
+    {
+      "company": "Moderna",
+      "title": "2027 Intern, TMF Systems & Operations",
+      "location": "Unknown",
+      "url": "https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Cambridge-Massachusetts/XMLNAME-2027-Intern--TMF-Systems---Operations_R20220",
+      "category": "pharma_biotech",
+      "track": "general",
+      "matched_keywords": "",
+      "source": "workday",
+      "first_seen_date": "2026-12-28",
+      "last_seen_date": "2026-12-28",
+      "status": "open"
+    },
+    {
+      "company": "Moderna",
+      "title": "2027 Intern, Commercial Communications",
+      "location": "Unknown",
+      "url": "https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Toronto---Canada/XMLNAME-2027-Intern--Commercial-Communications_R20426",
+      "category": "pharma_biotech",
+      "track": "general",
+      "matched_keywords": "",
+      "source": "workday",
+      "first_seen_date": "2026-12-28",
+      "last_seen_date": "2026-12-28",
+      "status": "open"
+    },
+    {
+      "company": "Regeneron",
+      "title": "Summer 2027 MD Internship- Human Genetics & Translational Research",
+      "location": "2 Locations",
+      "url": "https://regeneron.wd1.myworkdayjobs.com/Careers/job/TARRYTOWN/Summer-2027-MD-Internship--Human-Genetics---Translational-Research_R54056-1",
+      "category": "pharma_biotech",
+      "track": "technical",
+      "matched_keywords": "translational",
+      "source": "workday",
+      "first_seen_date": "2026-12-28",
+      "last_seen_date": "2026-12-28",
+      "status": "open"
+    },
     {
       "company": "Trinity Life Sciences",
       "title": "Summer Intern, Insights  - London, Hybrid",
@@ -11,7 +89,7 @@
       "matched_keywords": "",
       "source": "workday",
       "first_seen_date": "2026-12-24",
-      "last_seen_date": "2026-12-24",
+      "last_seen_date": "2026-12-28",
       "status": "open"
     },
     {
@@ -24,7 +102,7 @@
       "matched_keywords": "commercial strategy",
       "source": "workday",
       "first_seen_date": "2026-12-24",
-      "last_seen_date": "2026-12-24",
+      "last_seen_date": "2026-12-28",
       "status": "open"
     },
     {
@@ -895,8 +973,8 @@
       "matched_keywords": "",
       "source": "workday",
       "first_seen_date": "2026-10-29",
-      "last_seen_date": "2026-11-05",
-      "status": "closed"
+      "last_seen_date": "2026-12-28",
+      "status": "open"
     },
     {
       "company": "Moderna",
@@ -1480,7 +1558,7 @@
       "matched_keywords": "",
       "source": "workday",
       "first_seen_date": "2026-10-15",
-      "last_seen_date": "2026-12-24",
+      "last_seen_date": "2026-12-28",
       "status": "open"
     },
     {
@@ -1779,7 +1857,7 @@
       "matched_keywords": "market research",
       "source": "greenhouse",
       "first_seen_date": "2026-10-12",
-      "last_seen_date": "2026-12-24",
+      "last_seen_date": "2026-12-28",
       "status": "open"
     },
     {
@@ -1805,8 +1883,8 @@
       "matched_keywords": "",
       "source": "workday",
       "first_seen_date": "2026-10-08",
-      "last_seen_date": "2026-10-12",
-      "status": "closed"
+      "last_seen_date": "2026-12-28",
+      "status": "open"
     },
     {
       "company": "Moderna",
@@ -3924,7 +4002,7 @@
       "matched_keywords": "market access",
       "source": "greenhouse",
       "first_seen_date": "2026-08-23",
-      "last_seen_date": "2026-12-24",
+      "last_seen_date": "2026-12-28",
       "status": "open"
     },
     {
@@ -3945,100 +4023,100 @@
     {
       "company": "Moderna",
       "ats": "workday",
-      "status": "error",
-      "error": "HTTP 429 on wd1 -- response: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 100%;             font-family: 'Roboto', sans-serif;             color: #333333;         }          .graphicsContainer {             backgroun",
-      "last_checked": "2026-12-24T19:27:55.686713+00:00"
+      "status": "ok",
+      "error": null,
+      "last_checked": "2026-12-28T23:16:29.751631+00:00"
     },
     {
       "company": "Merck",
       "ats": "workday",
       "status": "error",
       "error": "HTTP 429 on wd5 -- response: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 100%;             font-family: 'Roboto', sans-serif;             color: #333333;         }          .graphicsContainer {             backgroun",
-      "last_checked": "2026-12-24T19:27:55.686713+00:00"
+      "last_checked": "2026-12-28T23:16:29.751631+00:00"
     },
     {
       "company": "Pfizer",
       "ats": "workday",
       "status": "error",
       "error": "HTTP 429 on wd1 -- response: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 100%;             font-family: 'Roboto', sans-serif;             color: #333333;         }          .graphicsContainer {             backgroun",
-      "last_checked": "2026-12-24T19:27:55.686713+00:00"
+      "last_checked": "2026-12-28T23:16:29.751631+00:00"
     },
     {
       "company": "Regeneron",
       "ats": "workday",
-      "status": "error",
-      "error": "HTTP 429 on wd1 -- response: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 100%;             font-family: 'Roboto', sans-serif;             color: #333333;         }          .graphicsContainer {             backgroun",
-      "last_checked": "2026-12-24T19:27:55.686713+00:00"
+      "status": "ok",
+      "error": null,
+      "last_checked": "2026-12-28T23:16:29.751631+00:00"
     },
     {
       "company": "Vertex Pharmaceuticals",
       "ats": "workday",
       "status": "error",
       "error": "HTTP 429 on wd501 -- response: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 100%;             font-family: 'Roboto', sans-serif;             color: #333333;         }          .graphicsContainer {             backgroun",
-      "last_checked": "2026-12-24T19:27:55.686713+00:00"
+      "last_checked": "2026-12-28T23:16:29.751631+00:00"
     },
     {
       "company": "Novartis",
       "ats": "workday",
       "status": "error",
       "error": "HTTP 429 on wd3 -- response: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 100%;             font-family: 'Roboto', sans-serif;             color: #333333;         }          .graphicsContainer {             backgroun",
-      "last_checked": "2026-12-24T19:27:55.686713+00:00"
+      "last_checked": "2026-12-28T23:16:29.751631+00:00"
     },
     {
       "company": "Bristol Myers Squibb",
       "ats": "workday",
       "status": "error",
       "error": "HTTP 429 on wd5 -- response: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 100%;             font-family: 'Roboto', sans-serif;             color: #333333;         }          .graphicsContainer {             backgroun",
-      "last_checked": "2026-12-24T19:27:55.686713+00:00"
+      "last_checked": "2026-12-28T23:16:29.751631+00:00"
     },
     {
       "company": "Genentech",
       "ats": "workday",
       "status": "error",
       "error": "HTTP 429 on wd3 -- response: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 100%;             font-family: 'Roboto', sans-serif;             color: #333333;         }          .graphicsContainer {             backgroun",
-      "last_checked": "2026-12-24T19:27:55.686713+00:00"
+      "last_checked": "2026-12-28T23:16:29.751631+00:00"
     },
     {
       "company": "Amgen",
       "ats": "workday",
       "status": "error",
       "error": "HTTP 429 on wd1 -- response: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 100%;             font-family: 'Roboto', sans-serif;             color: #333333;         }          .graphicsContainer {             backgroun",
-      "last_checked": "2026-12-24T19:27:55.686713+00:00"
+      "last_checked": "2026-12-28T23:16:29.751631+00:00"
     },
     {
       "company": "Gilead Sciences",
       "ats": "workday",
-      "status": "ok",
-      "error": null,
-      "last_checked": "2026-12-24T19:27:55.686713+00:00"
+      "status": "error",
+      "error": "HTTP 429 on wd1 -- response: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 100%;             font-family: 'Roboto', sans-serif;             color: #333333;         }          .graphicsContainer {             backgroun",
+      "last_checked": "2026-12-28T23:16:29.751631+00:00"
     },
     {
       "company": "Johnson & Johnson",
       "ats": "workday",
       "status": "error",
       "error": "HTTP 429 on wd5 -- response: <!DOCTYPE html> <html>  <head>     <style>         body {             text-align: center;             margin: 0;             height: 100%;             width: 100%;             font-family: 'Roboto', sans-serif;             color: #333333;         }          .graphicsContainer {             backgroun",
-      "last_checked": "2026-12-24T19:27:55.686713+00:00"
+      "last_checked": "2026-12-28T23:16:29.751631+00:00"
     },
     {
       "company": "Kiniksa Pharmaceuticals",
       "ats": "greenhouse",
       "status": "ok",
       "error": null,
-      "last_checked": "2026-12-24T19:27:55.686713+00:00"
+      "last_checked": "2026-12-28T23:16:29.751631+00:00"
     },
     {
       "company": "Trinity Life Sciences",
       "ats": "workday",
       "status": "ok",
       "error": null,
-      "last_checked": "2026-12-24T19:27:55.686713+00:00"
+      "last_checked": "2026-12-28T23:16:29.751631+00:00"
     },
     {
       "company": "Putnam Associates",
       "ats": "greenhouse",
       "status": "ok",
       "error": null,
-      "last_checked": "2026-12-24T19:27:55.686713+00:00"
+      "last_checked": "2026-12-28T23:16:29.751631+00:00"
     }
   ],
   "watchlist": [
